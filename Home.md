@@ -57,8 +57,8 @@ boolean isVisibleGrid = true; // 描画の基準として使用する水色の�
 Pageクラス（`Page.pde`）を継承して作っています．
 
 命名規則は以下です．
-| 役割 | クラス名 | 例 |
-|:-----------|:------------|:------------:|
+| 役割 | クラス名 | 命名例 |
+|:-----------|:------------|:------------|
 | 文章を書くページ | `DescriptionPage` | DescriptionPage |
 | 画像だけのページ | `LargeImagePage` | LargeImagePage2 |
 | 文章と画像が配置されるページ | `[クラス名]` + `[画像の枚数]` | DescriptionPage12 |
