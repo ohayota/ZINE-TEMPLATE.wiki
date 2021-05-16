@@ -44,6 +44,9 @@ boolean isTwoSheets = true; // 2ページを横に並べて，見開き1ペー�
 ### 基準グリッドの表示／非表示
 
 レイアウトの基準となるグリッドを用意しています．
+
+![グリッド画像](https://drive.google.com/file/d/1uG91EKPCQ_9kYv5Irdhen8SyjmYGZHel/view?usp=sharing)
+
 背景に水色のグリッドを表示する場合は，`ZineTemplate.pde`の以下の記述を`true`にしてください．
 デフォルトは`false`です．
 
