@@ -1,1 +1,41 @@
-Welcome to the ZINE-TEMPLATE wiki!
+## ZINE-TEMPLATE概要
+
+ProcessingでZINEのPDFを書き出したいときに使えるプログラムです．
+1ページA4サイズ（裁ち落としなし）での書き出しを想定しています．
+いくつかの配置テンプレートをまとめています．
+
+## 使用するフォント
+
+デフォルトで使用するフォントは以下です．
+フォントをインストールした上で実行してください．
+
+- [Bahnschrift Font](https://freefontsfamily.com/bahnschrift-font-free-download/)
+- [Noto Sans CJK JP](https://www.google.com/get/noto/)
+- [Noto Mono](https://www.google.com/get/noto/)
+
+## 使い方 - 初期設定
+
+プログラムと`ZINE-TEMPLATE/ZineTemplate/data/`に置かれたデータを使い，`ZINE-TEMPLATE/ZineTemplate/output`にPDFを1ページずつ書き出します．
+
+PDFを書き出すときは，`ZineTemplate.pde'の以下の記述を`true`にしてください．
+デフォルトは`true`です．
+
+``` Java
+boolean isExportPDF = true; // 全ページをPDFとして出力
+```
+
+1ページをA4サイズに書き出すか，2ページを横に並べてA3サイズに書き出すかを選べます．
+2ページを横に並べるときは，`ZineTemplate.pde'の以下の記述を`true`にしてください．
+デフォルトは`true`です．
+
+``` Java
+boolean isTwoSheets = true; // 2ページを横に並べて，見開き1ページとして表示
+```
+
+レイアウトの基準となるグリッドを用意しています．
+背景に水色のグリッドを表示する場合は，`ZineTemplate.pde'の以下の記述を`true`にしてください．
+デフォルトは`false`です．
+
+``` Java
+boolean isVisibleGrid = true; // 描画の基準として使用する水色のグリッドを，背景に表示
+```
