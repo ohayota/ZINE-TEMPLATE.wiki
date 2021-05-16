@@ -15,9 +15,11 @@ ProcessingでZINEのPDFを書き出したいときに使えるプログラムで
 
 # 使い方
 
+プログラムと`ZINE-TEMPLATE/ZineTemplate/data/`に置かれたデータを使い，`ZINE-TEMPLATE/ZineTemplate/output`にPDFを1ページずつ書き出します．
+
 ## 初期設定
 
-プログラムと`ZINE-TEMPLATE/ZineTemplate/data/`に置かれたデータを使い，`ZINE-TEMPLATE/ZineTemplate/output`にPDFを1ページずつ書き出します．
+### PDF書き出しの有効化／無効化
 
 PDFを書き出すときは，`ZineTemplate.pde`の以下の記述を`true`にしてください．
 デフォルトは`true`です．
@@ -25,6 +27,8 @@ PDFを書き出すときは，`ZineTemplate.pde`の以下の記述を`true`に�
 ``` Java
 boolean isExportPDF = true; // 全ページをPDFとして出力
 ```
+
+### ページ配置の変更
 
 書き出す時のページ配置を選べます．
 - A3サイズ：2ページを横に並べて書き出す
@@ -36,6 +40,8 @@ boolean isExportPDF = true; // 全ページをPDFとして出力
 ``` Java
 boolean isTwoSheets = true; // 2ページを横に並べて，見開き1ページとして表示
 ```
+
+### 基準グリッドの表示／非表示
 
 レイアウトの基準となるグリッドを用意しています．
 背景に水色のグリッドを表示する場合は，`ZineTemplate.pde`の以下の記述を`true`にしてください．
