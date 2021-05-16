@@ -1,10 +1,10 @@
-## ZINE-TEMPLATE概要
+# ZINE-TEMPLATE概要
 
 ProcessingでZINEのPDFを書き出したいときに使えるプログラムです．
 1ページA4サイズ（裁ち落としなし）での書き出しを想定しています．
 いくつかの配置テンプレートをまとめています．
 
-## 使用するフォント
+# 使用するフォント
 
 デフォルトで使用するフォントは以下です．
 フォントをインストールした上で実行してください．
@@ -13,11 +13,13 @@ ProcessingでZINEのPDFを書き出したいときに使えるプログラムで
 - [Noto Sans CJK JP](https://www.google.com/get/noto/)
 - [Noto Mono](https://www.google.com/get/noto/)
 
-## 使い方 - 初期設定
+# 使い方
+
+## 初期設定
 
 プログラムと`ZINE-TEMPLATE/ZineTemplate/data/`に置かれたデータを使い，`ZINE-TEMPLATE/ZineTemplate/output`にPDFを1ページずつ書き出します．
 
-PDFを書き出すときは，`ZineTemplate.pde'の以下の記述を`true`にしてください．
+PDFを書き出すときは，`ZineTemplate.pde`の以下の記述を`true`にしてください．
 デフォルトは`true`です．
 
 ``` Java
