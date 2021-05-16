@@ -65,13 +65,23 @@ Pageクラス（`Page.pde`）を継承して作っています．
 | コードを載せるページ | `[クラス名]` + `Code` | DescriptionPage1Code |
 | 各画像のサイズが異なるページ | `[クラス名]` + `mini` + `[サイズが異なる画像の枚数]` | DescriptionPage2mini1 |
 
-### 文章だけ
+### 文章を書くページ
 - [DescriptionPage]()
 
-### 文章＋コード（コード説明ブロック付き）
+### 画像だけのページ
+- [LargeImagePage]()
+- [LargeImagePage2]()
+
+### 文章と画像が配置されるページ
+- [DescriptionPage1]()
+- [DescriptionPage2]()
+- [DescriptionPage2mini1（各画像のサイズが異なるページ）]()
+- [DescriptionPage3]()
+- [DescriptionPage4]()
+- [DescriptionPage8]()
+- [DescriptionPage9]()
+- [DescriptionPage12]()
+
+### コードを載せるページ
 - [DescriptionPageCode]()
-
-### 画像＋文章
-
-- [Description]()
-- []()
+- [DescriptionPage1Code]()
