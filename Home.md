@@ -50,3 +50,28 @@ boolean isTwoSheets = true; // 2ページを横に並べて，見開き1ペー�
 ``` Java
 boolean isVisibleGrid = true; // 描画の基準として使用する水色のグリッドを，背景に表示
 ```
+
+# 配置テンプレート
+
+各配置テンプレートは，classとして作っています（`DescriptionPage.pde`のように，各pdeファイルに書いています）．
+Pageクラス（`Page.pde`）を継承して作っています．
+
+命名規則は以下です．
+| 役割 | クラス名 | 例 |
+|:-----------|:------------|:------------:|
+| 文章を書くページ | `DescriptionPage` | DescriptionPage |
+| 画像だけのページ | `LargeImagePage` | LargeImagePage2 |
+| 文章と画像が配置されるページ | `[クラス名]` + `[画像の枚数]` | DescriptionPage12 |
+| コードを載せるページ | `[クラス名]` + `Code` | DescriptionPage1Code |
+| 各画像のサイズが異なるページ | `[クラス名]` + `mini` + `[サイズが異なる画像の枚数]` | DescriptionPage2mini1 |
+
+### 文章だけ
+- [DescriptionPage]()
+
+### 文章＋コード（コード説明ブロック付き）
+- [DescriptionPageCode]()
+
+### 画像＋文章
+
+- [Description]()
+- []()
