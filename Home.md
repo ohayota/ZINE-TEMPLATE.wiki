@@ -45,13 +45,13 @@ boolean isTwoSheets = true; // 2ページを横に並べて，見開き1ペー�
 
 レイアウトの基準となるグリッドを用意しています．
 
-![グリッド画像](https://drive.google.com/file/d/1uG91EKPCQ_9kYv5Irdhen8SyjmYGZHel/view?usp=sharing)
+![グリッド画像](https://github.com/ohayota/ZINE-TEMPLATE/blob/main/ZineTemplate/data/grid.png?raw=true)
 
 背景に水色のグリッドを表示する場合は，`ZineTemplate.pde`の以下の記述を`true`にしてください．
 デフォルトは`false`です．
 
 ``` Java
-boolean isVisibleGrid = true; // 描画の基準として使用する水色のグリッドを，背景に表示
+boolean isVisibleGrid = false; // 描画の基準として使用する水色のグリッドを，背景に表示
 ```
 
 # 配置テンプレート
