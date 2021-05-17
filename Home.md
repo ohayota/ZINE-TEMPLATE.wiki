@@ -49,7 +49,7 @@ boolean isTwoSheets = true; // 2ページを横に並べて，見開き1ペー�
 
 ![グリッド画像](https://github.com/ohayota/ZINE-TEMPLATE/blob/main/ZineTemplate/data/grid.png?raw=true)
 
-背景に水色のグリッドを表示する場合は，`ZineTemplate.pde`の以下の記述を`true`にしてください．
+背景にグリッドを表示する場合は，`ZineTemplate.pde`の以下の記述を`true`にしてください．
 デフォルトは`false`です．
 
 ``` Java
