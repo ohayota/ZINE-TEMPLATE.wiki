@@ -17,7 +17,7 @@ Processing IDEで動作します．
 
 # 使い方
 
-プログラムと`ZINE-TEMPLATE/ZineTemplate/data/`に置かれたデータを使い，`ZINE-TEMPLATE/ZineTemplate/output`にPDFを1ページずつ書き出します．
+実行すると，コードと`ZINE-TEMPLATE/ZineTemplate/data/`に置かれたデータを使い，`ZINE-TEMPLATE/ZineTemplate/output`にPDFを1ページずつ書き出します．
 
 ## 初期設定
 
