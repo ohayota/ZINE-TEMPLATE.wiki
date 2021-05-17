@@ -16,5 +16,5 @@
 `ZineTemplate.pde`内の関数`generatePages()`内で，下記のようにしてページを生成します．
 
 ``` Java
-pages.add( new DescriptionPage9(Section.chap1_sec1, "description9/") );
+pages.add( new DescriptionPage8(Section.chap1_sec1, "description8/") );
 ```
