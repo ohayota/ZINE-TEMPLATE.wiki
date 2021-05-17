@@ -56,6 +56,28 @@ boolean isTwoSheets = true; // 2ページを横に並べて，見開き1ペー�
 boolean isVisibleGrid = false; // 描画の基準として使用する水色のグリッドを，背景に表示
 ```
 
+## 著者情報の設定
+
+`Author.pde`内の，執筆者の役割を示すクラス`Role`内の項目を追加／削除してください．役割を追加する場合は`role5`などとして追加します．
+
+``` Java
+role1("役割1"),
+role2("役割2"),
+role3("役割3"),
+role4("役割4");
+```
+
+次に`Author.pde`内の項目を追加／削除してください．著者を追加する場合は`author7`などとして追加します．
+
+``` Java
+author1("執筆者1", "author1", "執筆者1の所属", new Role[]{ Role.role1, Role.role2, Role.role3 }),
+author2("執筆者2", "author2", "執筆者2の所属", new Role[]{ Role.role1, Role.role2, Role.role3 }),
+author3("執筆者3", "author3", "執筆者3の所属", new Role[]{ Role.role1, Role.role2, Role.role3 }),
+author4("執筆者4", "author4", "執筆者4の所属", new Role[]{ Role.role1, Role.role4 }),
+author5("執筆者5", "author5", "執筆者5の所属", new Role[]{ Role.role1, Role.role4 }),
+author6("執筆者6", "author6", "執筆者6の所属", new Role[]{ Role.role1, Role.role4 });
+```
+
 # 配置テンプレート
 
 各配置テンプレートは，classとして作っています（`DescriptionPage.pde`のように，各pdeファイルに書いています）．
