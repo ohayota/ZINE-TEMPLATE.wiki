@@ -69,22 +69,22 @@ Pageクラス（`Page.pde`）を継承して作っています．
 | 各画像のサイズが異なるページ | `[クラス名]` + `mini` + `[サイズが異なる画像の枚数]` | DescriptionPage2mini1 |
 
 ### 文章を書くページ
-- [DescriptionPage]()
+- [DescriptionPage](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage)
 
 ### 画像だけのページ
-- [LargeImagePage]()
-- [LargeImagePage2]()
+- [LargeImagePage](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ALargeImagePage)
+- [LargeImagePage2](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ALargeImagePage2)
 
 ### 文章と画像が配置されるページ
-- [DescriptionPage1]()
-- [DescriptionPage2]()
+- [DescriptionPage1](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage1)
+- [DescriptionPage2](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage2)
 - [DescriptionPage2mini1（各画像のサイズが異なるページ）]()
-- [DescriptionPage3]()
-- [DescriptionPage4]()
-- [DescriptionPage8]()
-- [DescriptionPage9]()
-- [DescriptionPage12]()
+- [DescriptionPage3](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage3)
+- [DescriptionPage4](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage4)
+- [DescriptionPage8](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage8)
+- [DescriptionPage9](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage9)
+- [DescriptionPage12](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage12)
 
 ### コードを載せるページ
-- [DescriptionPageCode]()
-- [DescriptionPage1Code]()
+- [DescriptionPageCode](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPageCode)
+- [DescriptionPage1Code](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage1Code)
