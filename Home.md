@@ -78,7 +78,7 @@ Pageクラス（`Page.pde`）を継承して作っています．
 ### 文章と画像が配置されるページ
 - [DescriptionPage1](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage1)
 - [DescriptionPage2](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage2)
-- [DescriptionPage2mini1（各画像のサイズが異なるページ）]()
+- [DescriptionPage2mini1（各画像のサイズが異なるページ）](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage2mini1)
 - [DescriptionPage3](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage3)
 - [DescriptionPage4](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage4)
 - [DescriptionPage8](https://github.com/ohayota/ZINE-TEMPLATE/wiki/%E9%85%8D%E7%BD%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%EF%BC%9ADescriptionPage8)
