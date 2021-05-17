@@ -80,7 +80,21 @@ author6("執筆者6", "author6", "執筆者6の所属", new Role[]{ Role.role1, 
 
 ## 章／節情報の設定
 
-`Section.pde`内の，章／節のリストを表すクラス`Section`内の項目を追加／削除してください．
+`ZineTemplate.pde`にあるパスを表す変数を，必要に応じて追加／削除してください．
+
+``` Java
+// Sectionのenum内で使うパス
+static String cover_path = "cover/";
+static String foreword_path = "foreafter/foreword/";
+static String contents_path = "contents_table/";
+static String chap1_path = "chapter1/";
+static String sec1_path = "section1/";
+static String afterword_path = "foreafter/afterword/";
+static String colophon_path = "colophon/";
+static String backcover_path = "backcover/";
+```
+
+`Section.pde`内の，章／節のリストを表すクラス`Section`内の項目を追加／削除してください．先ほどのパスを表す変数を使って，パスを設定してください．
 
 ``` Java
 cover(cover_path, "表紙", new Author[]{ Author.author1 }),
