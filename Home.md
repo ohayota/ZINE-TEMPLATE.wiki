@@ -1,6 +1,6 @@
 # ZINE-TEMPLATE概要
 
-![表紙画像](https://github.com/ohayota/ZINE-TEMPLATE/wiki/images/Page11.png)
+![出力画像](https://github.com/ohayota/ZINE-TEMPLATE/wiki/images/Page11.png)
 
 ZINEのPDFを書き出したいときに使えるプログラムです．
 Processing IDEで動作します．
