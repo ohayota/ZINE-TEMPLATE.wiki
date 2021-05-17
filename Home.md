@@ -78,6 +78,23 @@ author5("執筆者5", "author5", "執筆者5の所属", new Role[]{ Role.role1, 
 author6("執筆者6", "author6", "執筆者6の所属", new Role[]{ Role.role1, Role.role4 });
 ```
 
+## 章／節情報の設定
+
+`Section.pde`内の，章／節のリストを表すクラス`Section`内の項目を追加／削除してください．
+
+``` Java
+cover(cover_path, "表紙", new Author[]{ Author.author1 }),
+  foreword(foreword_path, "まえがき", new Author[]{ Author.author1 }),
+  contents(contents_path, "目次", new Author[]{ Author.author1 }),
+  chap1_cover(chap1_path + cover_path, "1章", new Author[]{ Author.author1, Author.author2, Author.author3, Author.author4, Author.author5, Author.author6 }),
+  chap1_sec1_cover(chap1_path + sec1_path + cover_path, "1章1節表紙", new Author[]{ Author.author1 }),
+  chap1_sec1(chap1_path + sec1_path, "1章1節", new Author[]{ Author.author1 }),
+  afterword(afterword_path, "あとがき", new Author[]{ Author.author1, Author.author2, Author.author3, Author.author4, Author.author5, Author.author6 }),
+  colophon(colophon_path, "奥付", new Author[]{ Author.author1 }),
+  backcover(backcover_path, "裏表紙", new Author[]{ Author.author1 }),
+  empty("", "", new Author[]{});
+```
+
 # 配置テンプレート
 
 各配置テンプレートは，classとして作っています（`DescriptionPage.pde`のように，各pdeファイルに書いています）．
