@@ -9,7 +9,7 @@
 
 ## 使用方法
 
-画像素材や文章などを，画像のようなディレクトリ構造に配置します．
+画像素材や文章などを，このようなディレクトリ構造に配置します．
 
 ![ディレクトリ構造](https://github.com/ohayota/ZINE-TEMPLATE/wiki/images/desc2mini1_1dir.png)
 
