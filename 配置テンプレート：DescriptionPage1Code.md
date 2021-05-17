@@ -18,3 +18,5 @@
 ``` Java
 pages.add( new DescriptionPage1Code(Section.chap1_sec1, "description1Code/", 538) );
 ```
+
+`538`の部分は，コード表示エリア（グレー部分）の上端のY座標です．ちょうど良い高さに調整してください．
