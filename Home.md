@@ -67,7 +67,7 @@ role3("役割3"),
 role4("役割4");
 ```
 
-次に`Author.pde`内の項目を追加／削除してください．著者を追加する場合は`author7`などとして追加します．
+次に`Author.pde`内の，著者リストを表すクラス`Author`内の項目を追加／削除してください．著者を追加する場合は`author7`などとして追加します．
 
 ``` Java
 author1("執筆者1", "author1", "執筆者1の所属", new Role[]{ Role.role1, Role.role2, Role.role3 }),
