@@ -18,3 +18,5 @@
 ``` Java
 pages.add( new DescriptionPageCode(Section.chap1_sec1, "largeImage/", 424) );
 ```
+
+`424`の部分は，コード表示エリア（グレー部分）の上端のY座標です．ちょうど良い高さに調整してください．
