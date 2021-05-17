@@ -8,7 +8,7 @@
 
 ## 使用方法
 
-`ZineTemplate.pde`内の関数`generatePages()`で，下記のようにしてページを生成します．
+`ZineTemplate.pde`内の関数`generatePages()`内で，下記のようにしてページを生成します．
 
 ``` Java
 pages.add( new DescriptionPage1(Section.chap1_sec1, "description1/") );
