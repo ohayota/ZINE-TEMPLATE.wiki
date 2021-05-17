@@ -25,6 +25,15 @@ Processing IDEで動作します．
 
 実行すると，コードと`ZINE-TEMPLATE/ZineTemplate/data/`に置かれたデータを使い，`ZINE-TEMPLATE/ZineTemplate/output/`にPDFを1ページずつ書き出します．
 
+1つ1つのページは，`ZineTemplate.pde`内の`generatePages()`内に処理を書いて生成します．配置テンプレートについては，他のページで説明しています．
+
+``` Java
+// こんな感じで追加する
+pages.add( new CoverSpreadLeft(Section.chap1_sec1_cover) );　// 1章1節見開き表紙左
+pages.add( new CoverSpreadRight(Section.chap1_sec1_cover, color(#FFFFFF), null) );　// 1章1節見開き表紙右
+pages.add( new DescriptionPage(Section.chap1_sec1, "description/") ); // DescriptionPageの例
+```
+
 ## 初期設定
 
 ### PDF書き出しの有効化／無効化
