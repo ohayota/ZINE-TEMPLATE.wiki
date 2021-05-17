@@ -1,10 +1,14 @@
 # ZINE-TEMPLATE概要
 
+![表紙画像](https://github.com/ohayota/ZINE-TEMPLATE/wiki/images/Page11.png)
+
 ZINEのPDFを書き出したいときに使えるプログラムです．
 Processing IDEで動作します．
 
 1ページ分はA4サイズ（裁ち落としなし）での書き出しを想定しています．
 いくつかの配置テンプレートをまとめています．
+
+***
 
 # 使用するフォント
 
@@ -15,9 +19,11 @@ Processing IDEで動作します．
 - [Noto Sans CJK JP](https://www.google.com/get/noto/)
 - [Noto Mono](https://www.google.com/get/noto/)
 
+***
+
 # 使い方
 
-実行すると，コードと`ZINE-TEMPLATE/ZineTemplate/data/`に置かれたデータを使い，`ZINE-TEMPLATE/ZineTemplate/output`にPDFを1ページずつ書き出します．
+実行すると，コードと`ZINE-TEMPLATE/ZineTemplate/data/`に置かれたデータを使い，`ZINE-TEMPLATE/ZineTemplate/output/`にPDFを1ページずつ書き出します．
 
 ## 初期設定
 
@@ -108,6 +114,9 @@ colophon(colophon_path, "奥付", new Author[]{ Author.author1 }),
 backcover(backcover_path, "裏表紙", new Author[]{ Author.author1 }),
 empty("", "", new Author[]{});
 ```
+
+***
+
 
 # 配置テンプレート
 
